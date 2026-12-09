@@ -14,7 +14,7 @@
 ## التشغيل
 افتح الرابط التالي (بعد تفعيل GitHub Pages):
 
-`https://USERNAME.github.io/REPO-NAME/`
+`https://hussamalabsi.github.io/daftar-masrouf/`
 
 أو شغّله محليًا:
 
